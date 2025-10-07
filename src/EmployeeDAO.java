@@ -80,7 +80,7 @@ public class EmployeeDAO {
         return false;
     }
 
-    // Delete Employee
+    // Delete Employee as per ID 
     public boolean deleteEmployee(int id) {
         String sql = "DELETE FROM employees WHERE id=?";
         Connection conn = null;
